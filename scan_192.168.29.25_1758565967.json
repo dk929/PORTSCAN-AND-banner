@@ -1,0 +1,17 @@
+[
+  {
+    "port": 135,
+    "state": "open",
+    "banner": ""
+  },
+  {
+    "port": 139,
+    "state": "open",
+    "banner": ""
+  },
+  {
+    "port": 445,
+    "state": "open",
+    "banner": ""
+  }
+]

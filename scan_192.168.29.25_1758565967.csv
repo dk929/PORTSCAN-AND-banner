@@ -1,0 +1,4 @@
+port,state,banner
+135,open,
+139,open,
+445,open,
